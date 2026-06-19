@@ -1,36 +1,51 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Order & Chaos
 
-## Getting Started
+A web version of the Order and Chaos board game. Two players take turns placing X or O on a grid. Order wins with five in a row. Chaos wins if the board fills with no line of five.
 
-First, run the development server:
+Built with Next.js, React, and Tailwind CSS.
+
+## Play modes
+
+- **Human vs AI** - Play against the computer with adjustable role and turn order
+- **Local 2-player** - Pass-and-play on one device
+
+## Getting started
 
 ```bash
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [http://localhost:3000](http://localhost:3000).
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Scripts
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+| Command | Description |
+|---------|-------------|
+| `npm run dev` | Start dev server |
+| `npm run build` | Production build |
+| `npm test` | Run game logic tests |
+| `npm run lint` | ESLint |
 
-## Learn More
+## Rules
 
-To learn more about Next.js, take a look at the following resources:
+1. The board is 6x6 by default (7, 8, or 9 also available).
+2. On each turn, the active player chooses X or O, then picks an empty cell.
+3. **Order** wins if five X's or five O's appear in a row, column, or diagonal.
+4. **Chaos** wins if the board fills with no line of five.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+Rows are labeled a, b, c... and columns 1, 2, 3...
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## Project structure
 
-## Deploy on Vercel
+```
+src/
+  lib/game/          Pure game engine (board, win detection, AI)
+  hooks/             useGame reducer
+  components/game/   UI components
+  app/               Next.js App Router pages
+```
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+## License
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+MIT
