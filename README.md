@@ -2,6 +2,8 @@
 
 A web version of the Order and Chaos board game. Two players take turns placing X or O on a grid. Order wins with five in a row. Chaos wins if the board fills with no line of five.
 
+Play it at [ash2aung.me/order-n-chaos](https://ash2aung.me/order-n-chaos/).
+
 Built with Next.js, React, and Tailwind CSS.
 
 ## Play modes
@@ -24,6 +26,7 @@ Open [http://localhost:3000](http://localhost:3000).
 |---------|-------------|
 | `npm run dev` | Start dev server |
 | `npm run build` | Production build |
+| `npm run build:pages` | Static build for GitHub Pages, in `out/` |
 | `npm test` | Run game logic tests |
 | `npm run lint` | ESLint |
 

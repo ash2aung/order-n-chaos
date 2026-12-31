@@ -13,6 +13,8 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
+  metadataBase: new URL("https://ash2aung.me"),
+  alternates: { canonical: "/order-n-chaos/" },
   title: "Order & Chaos",
   description:
     "A strategic board game. Make five in a row as Order, or fill the board without a line as Chaos.",
